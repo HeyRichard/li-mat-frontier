@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T22:10:27.056Z",
-  "updateTime": "2026/12/2 22:10:27",
+  "lastUpdated": "2026-12-04T01:35:03.932Z",
+  "updateTime": "2026/12/4 01:35:03",
   "totalArticles": 50,
   "categories": [
     "材料创新",
@@ -16,7 +16,7 @@
       "description": "Researchers have developed a durable fluorine-free superhydrophobic coating for 7075 aluminium alloy, combining femtosecond laser texturing with a spot-like organic-inorganic reinforcement. The biomimetic cauliflower-like interface delivers a water contact angle of 163.4°, corrosion protection efficiency of 99.86 % and ice adhesion as low as 34 kPa.",
       "summary": "Researchers have developed a durable fluorine-free superhydrophobic coating for 7075 aluminium alloy, combining femtosecond laser texturing with a spo...",
       "relevanceScore": 60,
-      "finalScore": 76.66627846783977
+      "finalScore": 76.49998454018905
     },
     {
       "title": "Rigid-flexible interface enhances carbon fibre/epoxy performance",
@@ -26,7 +26,7 @@
       "description": "A novel \"rigid-flexible\" interface design combining lignin-based epoxy resin with nano-cerium oxide sol significantly enhances the mechanical performance of carbon fibre/epoxy composites. The approach increased interlaminar shear strength by 55 %, flexural strength by 95 % and tensile strength by 67 %, while using renewable lignin as an eco-friendly alternative to petroleum-based modifiers.",
       "summary": "A novel \"rigid-flexible\" interface design combining lignin-based epoxy resin with nano-cerium oxide sol significantly enhances the mechanical performa...",
       "relevanceScore": 50,
-      "finalScore": 43.94322218203712
+      "finalScore": 43.69129726247742
     },
     {
       "title": "ORNL, Boeing 3D Print Giant Aircraft Tooling Mold",
@@ -36,7 +36,7 @@
       "description": "The 3D-printed metal mold was developed through a partnership between the Department of Energy's Oak Ridge National Laboratory and the Boeing Company to explore state-of-the-art manufacturing methods for SFD tooling in thermoplastic composite production.",
       "summary": "The 3D-printed metal mold was developed through a partnership between the Department of Energy's Oak Ridge National Laboratory and the Boeing Company ...",
       "relevanceScore": 40,
-      "finalScore": 69.47663942330037
+      "finalScore": 69.3190261401557
     },
     {
       "title": "NIR Curing Enables Thick, Filler-Rich Anti-Corrosion Coatings",
@@ -46,7 +46,7 @@
       "description": "Researchers have developed a near-infrared (NIR) photopolymerisation strategy assisted by upconversion particles that overcomes the depth limitations of conventional UV curing. The approach enables uniform, complete curing of anti-corrosion coatings with up to 20 wt.% zinc molybdate filler and thicknesses above 750 µm.",
       "summary": "Researchers have developed a near-infrared (NIR) photopolymerisation strategy assisted by upconversion particles that overcomes the depth limitations ...",
       "relevanceScore": 90,
-      "finalScore": 89.80766528856083
+      "finalScore": 89.63563047547251
     },
     {
       "title": "Stabilised Zinc Flakes Enable Sustainable Water-borne Anti-corrosion Coatings",
@@ -56,7 +56,7 @@
       "description": "Additive-stabilised zinc flakes offer effective corrosion protection while meeting sustainability demands.",
       "summary": "Additive-stabilised zinc flakes offer effective corrosion protection while meeting sustainability demands....",
       "relevanceScore": 90,
-      "finalScore": 87.07190795627741
+      "finalScore": 86.89142293439645
     },
     {
       "title": "Nippon Paint Holdings to reacquire European automotive coatings business",
@@ -66,7 +66,7 @@
       "description": "Nippon Paint Holdings has announced the reacquisition of its European automotive coatings business from the Wuthelam Group. The transaction, valued at approximately EUR 47 million, follows a restructuring period during which the business was held by the controlling shareholder and has since returned to profitability.",
       "summary": "Nippon Paint Holdings has announced the reacquisition of its European automotive coatings business from the Wuthelam Group. The transaction, valued at...",
       "relevanceScore": 90,
-      "finalScore": 68.99788876821485
+      "finalScore": 68.76157670566057
     },
     {
       "title": "PET-RAFT Delivers Degradable Antimicrobial Polymers for Health Use",
@@ -76,7 +76,7 @@
       "description": "Researchers have used photoinduced electron/energy transfer RAFT (PET-RAFT) polymerisation to synthesise redox-responsive, degradable cationic antimicrobial polymers derived from lipoic acid. Tuning hydrophobicity and degree of polymerisation enabled strong activity against clinically relevant bacteria and fungi, while preserving biocompatibility and end-of-life degradability.",
       "summary": "Researchers have used photoinduced electron/energy transfer RAFT (PET-RAFT) polymerisation to synthesise redox-responsive, degradable cationic antimic...",
       "relevanceScore": 60,
-      "finalScore": 75.27346114334526
+      "finalScore": 75.1028650807562
     },
     {
       "title": "Bio-based methacrylates yield selective antimicrobial polymers",
@@ -86,7 +86,7 @@
       "description": "Researchers have developed 15 amphiphilic random copolymers from amino acid-derived and terpene-based methacrylates, demonstrating that lysine-rich compositions deliver the highest antimicrobial activity and selectivity. The findings open new pathways for sustainable alternatives to conventional antibiotics.",
       "summary": "Researchers have developed 15 amphiphilic random copolymers from amino acid-derived and terpene-based methacrylates, demonstrating that lysine-rich co...",
       "relevanceScore": 60,
-      "finalScore": 40.64529863619342
+      "finalScore": 40.36774308570003
     },
     {
       "title": "Lignin–zein adhesive enables fully bio-based, debondable plywood",
@@ -96,7 +96,7 @@
       "description": "Researchers have developed a water-borne wood adhesive combining zein protein and lignin that avoids formaldehyde and synthetic cross-linkers. The fully bio-based system delivers competitive bonding performance for plywood and can be debonded on demand, enabling adhesive recovery and reuse.",
       "summary": "Researchers have developed a water-borne wood adhesive combining zein protein and lignin that avoids formaldehyde and synthetic cross-linkers. The ful...",
       "relevanceScore": 40,
-      "finalScore": 47.532684827604996
+      "finalScore": 47.30729104511484
     },
     {
       "title": "Hybrid Nanoparticles Boost Epoxy Anti-Corrosion and Wet Adhesion",
@@ -106,7 +106,7 @@
       "description": "Researchers have developed an epoxy nanocomposite coating containing GPMS-functionalised SiO₂/Al₂O₃ hybrid nanoparticles that cuts corrosion current density by more than two orders of magnitude on carbon steel. The 1:1 hybrid system also preserves 9.3 MPa wet adhesion after 40 days of salt-water immersion.",
       "summary": "Researchers have developed an epoxy nanocomposite coating containing GPMS-functionalised SiO₂/Al₂O₃ hybrid nanoparticles that cuts corrosion current d...",
       "relevanceScore": 70,
-      "finalScore": 80.50549897884122
+      "finalScore": 80.33561963484945
     },
     {
       "title": "Eggshell-Reinforced Coating Offers Fluorine-Free Corrosion Defence",
@@ -116,7 +116,7 @@
       "description": "Researchers have developed a fluorine-free superhydrophobic coating using discarded eggshells as a microscale skeleton, delivering strong mechanical durability and six orders of magnitude improvement in corrosion resistance. The coating retained its superhydrophobicity after 250 sandpaper abrasion cycles and 120 days of outdoor atmospheric exposure.",
       "summary": "Researchers have developed a fluorine-free superhydrophobic coating using discarded eggshells as a microscale skeleton, delivering strong mechanical d...",
       "relevanceScore": 60,
-      "finalScore": 78.26872582994861
+      "finalScore": 78.10738154261477
     },
     {
       "title": "Surventis and NIO Sign Automotive Coatings MOU",
@@ -126,7 +126,7 @@
       "description": "Surventis and NIO have signed a memorandum of understanding to extend and deepen their decade-long strategic partnership in automotive coatings. The agreement covers color design, color development, digital and sustainable solutions, and the optimization of coating processes across NIO's full vehicle lineup.",
       "summary": "Surventis and NIO have signed a memorandum of understanding to extend and deepen their decade-long strategic partnership in automotive coatings. The a...",
       "relevanceScore": 60,
-      "finalScore": 76.90673024579931
+      "finalScore": 76.74117902573612
     },
     {
       "title": "HOF-Based Self-Healing Coating Boosts Anticorrosion Performance",
@@ -136,7 +136,7 @@
       "description": "Researchers have developed a smart self-healing anticorrosion coating by encapsulating 8-hydroxyquinoline inside hydrogen-bonded organic framework (HOF) nanocontainers and incorporating them into a water-borne epoxy matrix. The pH-responsive system achieved 99.97 % anticorrosion efficiency on Q235 steel after 36 days of immersion in salt solution.",
       "summary": "Researchers have developed a smart self-healing anticorrosion coating by encapsulating 8-hydroxyquinoline inside hydrogen-bonded organic framework (HO...",
       "relevanceScore": 60,
-      "finalScore": 72.02968064948156
+      "finalScore": 71.84906519587152
     },
     {
       "title": "Akzo Nobel Completes Sale of Indonesia Decorative Paints Business",
@@ -146,7 +146,7 @@
       "description": "Akzo Nobel has finalized the divestment of its stake in the Indonesia Decorative Paints joint venture to Nippon Paint, marking the first closing in a broader series of decorative paints divestments across Southeast Asia. The Dutch coatings manufacturer retains full ownership of its coatings activities in Indonesia.",
       "summary": "Akzo Nobel has finalized the divestment of its stake in the Indonesia Decorative Paints joint venture to Nippon Paint, marking the first closing in a ...",
       "relevanceScore": 40,
-      "finalScore": 69.69809171784925
+      "finalScore": 69.54116245667703
     },
     {
       "title": "Bio-based Epoxy Coating Resists Marine Corrosion for 2,640 h",
@@ -156,7 +156,7 @@
       "description": "A new vanillin-derived epoxy coating with Schiff base linkages combines intrinsic flame retardancy, antibacterial activity, thermal self-healing and long-term marine corrosion protection. The system withstood 2,640 h of continuous salt spray testing without visible corrosion and achieved a glass transition temperature of 197 °C.",
       "summary": "A new vanillin-derived epoxy coating with Schiff base linkages combines intrinsic flame retardancy, antibacterial activity, thermal self-healing and l...",
       "relevanceScore": 60,
-      "finalScore": 69.05253398564983
+      "finalScore": 68.86272271974353
     },
     {
       "title": "BOSAD Chairman Tolga Kayalar on the Future of Turkish Coatings",
@@ -166,7 +166,7 @@
       "description": "Rising costs, shifting supply chains and sustainability demands are testing Türkiye’s paint and coatings manufacturers. For Tolga Kayalar, newly-elected Chairman of the Turkish paints and coatings industry association BOSAD, they also create an opportunity to compete on innovation, quality and reliability rather than price alone. In this interview with European Coatings, he outlines BOSAD’s priorities for R&D, digitalisation and exports - and how Turkish manufacturers can have a stronger...",
       "summary": "Rising costs, shifting supply chains and sustainability demands are testing Türkiye’s paint and coatings manufacturers. For Tolga Kayalar, newly-elect...",
       "relevanceScore": 40,
-      "finalScore": 68.12226713813237
+      "finalScore": 67.96047046910854
     },
     {
       "title": "Berger Paints Acquires Industrial Flooring Maker Rocland",
@@ -176,7 +176,7 @@
       "description": "Indian paint and coatings manufacturer Berger Paints India has agreed to acquire Rocland, a Pune-based maker of industrial and chemical-resistant flooring, for up to EUR 2.07 million. The deal adds an industrial flooring segment to Berger Paints' existing paints and coatings business.",
       "summary": "Indian paint and coatings manufacturer Berger Paints India has agreed to acquire Rocland, a Pune-based maker of industrial and chemical-resistant floo...",
       "relevanceScore": 40,
-      "finalScore": 68.03721954192895
+      "finalScore": 67.87516017784195
     },
     {
       "title": "Microplastic Ocean-Color Study Fails Basic Scrutiny",
@@ -186,7 +186,7 @@
       "description": "A widely reported study linking microplastics to ocean color change relies on flawed sampling methods, unrepresentative polymer selection, and fabricated data inputs.",
       "summary": "A widely reported study linking microplastics to ocean color change relies on flawed sampling methods, unrepresentative polymer selection, and fabrica...",
       "relevanceScore": 40,
-      "finalScore": 67.86147231706086
+      "finalScore": 67.69887010484645
     },
     {
       "title": "Inside the End-of-Life Case for Fluoropolymers",
@@ -196,7 +196,7 @@
       "description": "As Europe considers how PFAS should be regulated under REACH, the question of what happens to fluoropolymers once they reach the end of their life deserves closer attention. By Caroline Andersson, ­Director Fluoropolymers Product Group, Plastics Europe.",
       "summary": "As Europe considers how PFAS should be regulated under REACH, the question of what happens to fluoropolymers once they reach the end of their life des...",
       "relevanceScore": 40,
-      "finalScore": 67.77983570642125
+      "finalScore": 67.61698133499782
     },
     {
       "title": "TPE Solutions Launches XPM Plastics Compounding Plant",
@@ -206,7 +206,7 @@
       "description": "TPE Solutions launches XPM Plastics Compounding, a $12 million Massachusetts facility expanding twin-screw extrusion capabilities for engineered thermoplastic formulations and domestic manufacturing.",
       "summary": "TPE Solutions launches XPM Plastics Compounding, a $12 million Massachusetts facility expanding twin-screw extrusion capabilities for engineered therm...",
       "relevanceScore": 40,
-      "finalScore": 66.94467846185653
+      "finalScore": 66.77924445626452
     },
     {
       "title": "Lotus-Inspired Superhydrophobic Coating Self-Heals in 15 Seconds",
@@ -216,7 +216,27 @@
       "description": "Inspired by the microstructure of lotus leaves, researchers have developed a shape-memory superhydrophobic epoxy coating with micro-pillar arrays and dual-scale ZIF-8 particles that recovers from mechanical damage in 15 s under near-infrared light. The system delivers a self-healing efficiency of 95.2 % and strong corrosion protection for metal components.",
       "summary": "Inspired by the microstructure of lotus leaves, researchers have developed a shape-memory superhydrophobic epoxy coating with micro-pillar arrays and ...",
       "relevanceScore": 40,
-      "finalScore": 66.41961105682857
+      "finalScore": 66.25255522273943
+    },
+    {
+      "title": "Machine Learning Predicts Automotive Paint Defects With 94 % Accuracy",
+      "link": "https://www.european-coatings.com/news/coatings-technologies/machine-learning-predicts-automotive-paint-defects-with-94-accuracy/",
+      "date": "2026-12-03T13:03:59.000Z",
+      "category": "汽车防腐",
+      "description": "Researchers at Lucky Motor Corporation have applied machine learning and exploratory data analysis to identify the key factors driving surface defects in automotive paint shops. The best-performing model achieved an R² of 0.94, offering a data-driven route to quality control, process optimisation and waste reduction.",
+      "summary": "Researchers at Lucky Motor Corporation have applied machine learning and exploratory data analysis to identify the key factors driving surface defects...",
+      "relevanceScore": 30,
+      "finalScore": 65
+    },
+    {
+      "title": "Euro NCAP finds wide safety gaps in small affordable cars",
+      "link": "https://www.automotiveworld.com/topics/oems/euro-ncap-finds-wide-safety-gaps-in-small-affordable-cars/",
+      "date": "2026-12-03T06:30:37.000Z",
+      "category": "车内健康",
+      "description": "Euro NCAP’s results show small affordable cars can protect occupants well, but price alone tells buyers little about crash safety\nThe post Euro NCAP finds wide safety gaps in small affordable cars appeared first on Automotive World.",
+      "summary": "Euro NCAP’s results show small affordable cars can protect occupants well, but price alone tells buyers little about crash safety\nThe post Euro NCAP f...",
+      "relevanceScore": 30,
+      "finalScore": 64.93676213899265
     },
     {
       "title": "Chevron Phillips Unveils New Blown Film Resin",
@@ -226,7 +246,7 @@
       "description": "Chevron Phillips Chemical has introduced Marlex TRB-140 Polyethylene, a bimodal high-density resin engineered to improve bubble stability and film quality for blown film manufacturers.",
       "summary": "Chevron Phillips Chemical has introduced Marlex TRB-140 Polyethylene, a bimodal high-density resin engineered to improve bubble stability and film qua...",
       "relevanceScore": 30,
-      "finalScore": 65
+      "finalScore": 64.84400327330015
     },
     {
       "title": "Researchers Weave Polymer Sensor Directly Onto Skin",
@@ -236,7 +256,7 @@
       "description": "Scientists developed a technique for electrospinning conductive nanofiber mesh directly onto skin, creating flexible sensors for health monitoring and human-machine interfaces.",
       "summary": "Scientists developed a technique for electrospinning conductive nanofiber mesh directly onto skin, creating flexible sensors for health monitoring and...",
       "relevanceScore": 30,
-      "finalScore": 64.92412226553547
+      "finalScore": 64.76789116764657
     },
     {
       "title": "Particle Simulation Predicts Robot Spray Coating Thickness Fast",
@@ -246,7 +266,7 @@
       "description": "Researchers have developed a particle-system-based simulation method for predicting robot spray coating thickness, combining fast computation with physical interpretability. Implemented in Unity, the framework completes a single simulation in seconds to tens of seconds while keeping prediction errors within 12 % on planar specimens.",
       "summary": "Researchers have developed a particle-system-based simulation method for predicting robot spray coating thickness, combining fast computation with phy...",
       "relevanceScore": 30,
-      "finalScore": 64.92206552404437
+      "finalScore": 64.76582807329117
     },
     {
       "title": "BCF Marks 30 Years of Coatings Care",
@@ -256,17 +276,7 @@
       "description": "The British Coatings Federation is celebrating three decades of its voluntary Coatings Care program, highlighting significant long-term improvements in health, safety, and environmental performance across the UK coatings and printing ink industry.",
       "summary": "The British Coatings Federation is celebrating three decades of its voluntary Coatings Care program, highlighting significant long-term improvements i...",
       "relevanceScore": 30,
-      "finalScore": 64.88268560222193
-    },
-    {
-      "title": "Hyundai Study Car 2.0 uses Novelis recycled aluminium",
-      "link": "https://www.automotiveworld.com/news/hyundai-study-car-2-0-uses-novelis-recycled-aluminium/",
-      "date": "2026-12-02T06:05:47.000Z",
-      "category": "材料创新",
-      "description": "Using post-industrial scrap gives Novelis a reliable recycled feed, but closing the loop on end-of-life vehicles remains a harder task\nThe post Hyundai Study Car 2.0 uses Novelis recycled aluminium appeared first on Automotive World.",
-      "summary": "Using post-industrial scrap gives Novelis a reliable recycled feed, but closing the loop on end-of-life vehicles remains a harder task\nThe post Hyunda...",
-      "relevanceScore": 30,
-      "finalScore": 64.8577108841157
+      "finalScore": 64.72632651474396
     },
     {
       "title": "US Plastics Trade Hits $147 Billion Mark",
@@ -276,7 +286,7 @@
       "description": "PLASTICS' global trends report shows the U.S. plastics industry generating $147 billion in trade, ranking second worldwide, with a favorable outlook for 2026-2027.",
       "summary": "PLASTICS' global trends report shows the U.S. plastics industry generating $147 billion in trade, ranking second worldwide, with a favorable outlook f...",
       "relevanceScore": 30,
-      "finalScore": 64.73247402495763
+      "finalScore": 64.575650963875
     },
     {
       "title": "Export Rules Every US Plastics Manufacturer Should Know",
@@ -286,7 +296,7 @@
       "description": "US plastics exports topped $78 billion in 2025. As manufacturers target new global markets, understanding export classification, screening, and documentation rules is now essential.",
       "summary": "US plastics exports topped $78 billion in 2025. As manufacturers target new global markets, understanding export classification, screening, and docume...",
       "relevanceScore": 30,
-      "finalScore": 64.7182691532048
+      "finalScore": 64.5614022161063
     },
     {
       "title": "Why Paper Can't Replace Single-Use Plastic",
@@ -296,7 +306,7 @@
       "description": "Paper is replacing single-use plastic across packaging and foodservice, but experts caution that coatings, water-intensive manufacturing, and recycling limitations mean paper isn't always the more sustainable choice.",
       "summary": "Paper is replacing single-use plastic across packaging and foodservice, but experts caution that coatings, water-intensive manufacturing, and recyclin...",
       "relevanceScore": 30,
-      "finalScore": 64.6933131327485
+      "finalScore": 64.53636911147993
     },
     {
       "title": "Formaldehyde-Free Honeymoon Adhesive Bonds Wood in Seconds",
@@ -306,7 +316,7 @@
       "description": "Researchers have developed a formaldehyde-free phenolic honeymoon adhesive based on a fast polycondensation reaction between 3,5-dimethoxyphenol and glutaraldehyde. The system cures within seconds and achieved a maximum bonding strength of 9.99 MPa on three-layer plywood, offering a sustainable alternative to traditional formaldehyde-based wood adhesives.",
       "summary": "Researchers have developed a formaldehyde-free phenolic honeymoon adhesive based on a fast polycondensation reaction between 3,5-dimethoxyphenol and g...",
       "relevanceScore": 30,
-      "finalScore": 64.65725070824027
+      "finalScore": 64.5001952973345
     },
     {
       "title": "Reducing and Replacing Talc in Coatings",
@@ -316,7 +326,7 @@
       "description": "Reformulation strategies to meet performance and cost targets",
       "summary": "Reformulation strategies to meet performance and cost targets...",
       "relevanceScore": 30,
-      "finalScore": 64.64620039713809
+      "finalScore": 64.48911085402514
     },
     {
       "title": "Polyaspartic Coatings Show Promise for Rain Erosion Protection",
@@ -326,7 +336,7 @@
       "description": "Researchers at Fraunhofer IFAM have demonstrated that polyaspartic coatings, when optimised for particle dispersion and application process, can match or exceed the rain erosion resistance of commercial protection systems — with the added potential of self-healing functionality.",
       "summary": "Researchers at Fraunhofer IFAM have demonstrated that polyaspartic coatings, when optimised for particle dispersion and application process, can match...",
       "relevanceScore": 30,
-      "finalScore": 64.47558968381205
+      "finalScore": 64.31797315823147
     },
     {
       "title": "PPG Study Reveals Diverse Paint Buying Habits Across Europe",
@@ -336,7 +346,7 @@
       "description": "A PPG-commissioned consumer study covering seven European countries shows significant national differences in repainting motivations, color preferences, and purchasing behavior. Maintenance drives repainting in some markets, while style considerations dominate in others.",
       "summary": "A PPG-commissioned consumer study covering seven European countries shows significant national differences in repainting motivations, color preference...",
       "relevanceScore": 30,
-      "finalScore": 64.45062030789153
+      "finalScore": 64.29292665688848
     },
     {
       "title": "Lignin-Derived Monomer Reshapes Radical Copolymerisation Routes",
@@ -346,7 +356,7 @@
       "description": "Researchers have shown that guaiacyl itaconate (IAnG) – a fully bio-derivable monomer made from lignin-based guaiacol and itaconic anhydride – actively reshapes the radical copolymerisation with methyl methacrylate (MMA). The non-ideal behaviour affects chain composition, thermal properties and aqueous self-assembly, highlighting both opportunities and challenges for bio-based functional polymers.",
       "summary": "Researchers have shown that guaiacyl itaconate (IAnG) – a fully bio-derivable monomer made from lignin-based guaiacol and itaconic anhydride – activel...",
       "relevanceScore": 30,
-      "finalScore": 64.42277416497632
+      "finalScore": 64.26499450279132
     },
     {
       "title": "PFAS-free Hydrophilic Coating Cuts Aircraft Ice Adhesion to 20 kPa",
@@ -356,7 +366,7 @@
       "description": "Researchers at TU Delft have developed PFAS-free hydrophilic coating strategies that reduce ice adhesion on aerospace substrates to below 20 kPa through the formation of a non-freezing surface water layer. A UV-curable cationic DMC spray coating delivered consistently low ice adhesion across cyclic testing.",
       "summary": "Researchers at TU Delft have developed PFAS-free hydrophilic coating strategies that reduce ice adhesion on aerospace substrates to below 20 kPa throu...",
       "relevanceScore": 30,
-      "finalScore": 63.74161076514523
+      "finalScore": 63.58172712506622
     },
     {
       "title": "Uta Holzenkamp Appointed New CEO of Heraeus Precious Metals",
@@ -366,7 +376,7 @@
       "description": "Starting December 1, 2026, Heraeus Precious Metals will welcome Uta Holzenkamp as its new CEO. The seasoned manager from the coatings and chemical industries is set to drive the company’s continued growth and strategic transformation.",
       "summary": "Starting December 1, 2026, Heraeus Precious Metals will welcome Uta Holzenkamp as its new CEO. The seasoned manager from the coatings and chemical ind...",
       "relevanceScore": 30,
-      "finalScore": 63.487816878422
+      "finalScore": 63.32714931964239
     },
     {
       "title": "Feedstock Tightness Reshapes Recycled Resin Pricing Trends",
@@ -376,7 +386,7 @@
       "description": "Seasonal bale tightness is reshaping US rPET, rHDPE, and rPP pricing as ICIS experts weigh in on supply, trade, and demand trends.",
       "summary": "Seasonal bale tightness is reshaping US rPET, rHDPE, and rPP pricing as ICIS experts weigh in on supply, trade, and demand trends....",
       "relevanceScore": 30,
-      "finalScore": 63.34239189953699
+      "finalScore": 63.18127515200049
     },
     {
       "title": "Growing Opportunities in Packaging Coatings",
@@ -386,7 +396,7 @@
       "description": "Barrier coatings continue to dominate the global packaging coatings market, which is projected to be worth nearly EUR 13.4 in 2026, according to new research from Smithers. By Adam Page, Smithers.",
       "summary": "Barrier coatings continue to dominate the global packaging coatings market, which is projected to be worth nearly EUR 13.4 in 2026, according to new r...",
       "relevanceScore": 30,
-      "finalScore": 63.319249551122844
+      "finalScore": 63.158061321487494
     },
     {
       "title": "Sustainable Polypropylene Packaging in Healthcare",
@@ -396,7 +406,7 @@
       "description": "Europe is advancing circular packaging strategies that could serve as a roadmap for US pharmaceutical manufacturers and some medical device manufacturers.",
       "summary": "Europe is advancing circular packaging strategies that could serve as a roadmap for US pharmaceutical manufacturers and some medical device manufactur...",
       "relevanceScore": 30,
-      "finalScore": 63.30305471520007
+      "finalScore": 63.141816462946366
     },
     {
       "title": "Plastic Alternatives Could Generate More GHGs",
@@ -406,7 +416,7 @@
       "description": "Replacing single-use polyethylene packaging could increase greenhouse gas emissions by 190% in the US and 50% in Europe, according to new research.",
       "summary": "Replacing single-use polyethylene packaging could increase greenhouse gas emissions by 190% in the US and 50% in Europe, according to new research....",
       "relevanceScore": 30,
-      "finalScore": 63.106029564724054
+      "finalScore": 62.944182741074314
     },
     {
       "title": "Plastics Industry Groups React to Permitting Reform Bill",
@@ -416,7 +426,7 @@
       "description": "The US Senate passed federal permitting reform legislation that industry groups say could speed up water, energy, broadband and transportation projects nationwide.",
       "summary": "The US Senate passed federal permitting reform legislation that industry groups say could speed up water, energy, broadband and transportation project...",
       "relevanceScore": 30,
-      "finalScore": 63.09569510650448
+      "finalScore": 62.93381636177437
     },
     {
       "title": "Shalimar Paints and Infra Market Plan Merger",
@@ -426,7 +436,7 @@
       "description": "India's oldest paint company, Shalimar Paints, is set to merge with its promoter Infra Market in a deal valuing the combined business at approx. EUR 2.1 billion. The transaction would transform the historic paint manufacturer into a diversified building-materials platform, bringing major institutional investors onto the shareholder register of the merged listed company.",
       "summary": "India's oldest paint company, Shalimar Paints, is set to merge with its promoter Infra Market in a deal valuing the combined business at approx. EUR 2...",
       "relevanceScore": 30,
-      "finalScore": 63.067875674517715
+      "finalScore": 62.905911001110375
     },
     {
       "title": "Zwitterionic Coating Cuts Toilet Water Consumption by 88.6 %",
@@ -436,7 +446,7 @@
       "description": "Researchers have developed a zwitterionic polymer coating for ceramic sanitary ware that reduces the water needed to flush synthetic faeces by 88.6 % and cuts bacterial adhesion by 98.7 %. The approach offers a durable, lubricant-free alternative to slippery coatings for addressing global water scarcity.",
       "summary": "Researchers have developed a zwitterionic polymer coating for ceramic sanitary ware that reduces the water needed to flush synthetic faeces by 88.6 % ...",
       "relevanceScore": 30,
-      "finalScore": 63.03652505778909
+      "finalScore": 62.874463548579094
     },
     {
       "title": "Mussel-Inspired Self-Healing Coating Protects Concrete Structures",
@@ -446,7 +456,7 @@
       "description": "Researchers have developed a bio-inspired self-healing acrylic coating that combines mussel-inspired catechol chemistry with dynamic disulfide bonds for the protection of cement-based materials. The dual-dynamic system achieves adhesion of 4.76 MPa, 93.8 % thermal self-healing efficiency and a 74 % reduction in chloride migration.",
       "summary": "Researchers have developed a bio-inspired self-healing acrylic coating that combines mussel-inspired catechol chemistry with dynamic disulfide bonds f...",
       "relevanceScore": 30,
-      "finalScore": 62.79827960252002
+      "finalScore": 62.63548220061326
     },
     {
       "title": "Thermally Conductive Plastics Help Meet Challenges of Hotter Electronics",
@@ -456,7 +466,7 @@
       "description": "As electronic components become smaller and lighter yet more powerful, effective heat dissipation has grown in importance. If not removed efficiently, excessive heat generated during operation could affect part reliability and performance and shorten useful life. Thermally conductive plastics may provide solutions.",
       "summary": "As electronic components become smaller and lighter yet more powerful, effective heat dissipation has grown in importance. If not removed efficiently,...",
       "relevanceScore": 30,
-      "finalScore": 62.233247306336416
+      "finalScore": 62.06870463235418
     },
     {
       "title": "Transparent Coating Delivers Winter De-Icing and Summer Cooling",
@@ -466,7 +476,7 @@
       "description": "Researchers have developed a transparent solid slippery coating that combines passive anti-icing with photothermal de-icing in winter and summer thermal management. Based on a phenyl/methylsiloxane network with CsₓWO₃ nanoparticles, the coating reaches 86.5 °C under sunlight while maintaining above 83 % visible transparency.",
       "summary": "Researchers have developed a transparent solid slippery coating that combines passive anti-icing with photothermal de-icing in winter and summer therm...",
       "relevanceScore": 30,
-      "finalScore": 62.10789024800028
+      "finalScore": 61.942960371065475
     },
     {
       "title": "Machine vision detects and grades chipping in automotive coatings",
@@ -476,7 +486,7 @@
       "description": "Researchers have developed an automated machine vision system for the objective detection and grading of chipping defects on automotive coatings. The method delivers consistent results, correlates strongly with expert inspectors and cuts inspection time roughly sevenfold.",
       "summary": "Researchers have developed an automated machine vision system for the objective detection and grading of chipping defects on automotive coatings. The ...",
       "relevanceScore": 60,
-      "finalScore": 62.1000505904985
+      "finalScore": 61.88876448995565
     },
     {
       "title": "PureCycle, WM Forge Major Plastic Recycling Deal",
@@ -486,7 +496,7 @@
       "description": "PureCycle Technologies and WM announced a long-term feedstock deal, supplying nearly 25 million pounds of recycled polypropylene yearly to boost circular plastic production.",
       "summary": "PureCycle Technologies and WM announced a long-term feedstock deal, supplying nearly 25 million pounds of recycled polypropylene yearly to boost circu...",
       "relevanceScore": 30,
-      "finalScore": 61.98140865957616
+      "finalScore": 61.816088106239604
     },
     {
       "title": "PET Plastic Bottles Can Advance Circularity and Reduce Emissions by 50%, According to New Report",
@@ -496,17 +506,7 @@
       "description": "",
       "summary": "...",
       "relevanceScore": 30,
-      "finalScore": 61.92392407044633
-    },
-    {
-      "title": "Fire-Safe Coating Delays Lithium-Ion Battery Thermal Runaway",
-      "link": "https://www.european-coatings.com/news/coatings-technologies/fire-safe-coating-delays-lithium-ion-battery-thermal-runaway/",
-      "date": "2026-11-19T07:59:54.000Z",
-      "category": "汽车防腐",
-      "description": "Researchers have developed a composite flame-retardant epoxy coating combining modified magnesium hydroxide with pentaerythritol phosphate (PEPA) that achieves UL-94 V-0 classification and reduces smoke production by up to 76 %. Applied to lithium-ion batteries, the coating delayed thermal runaway onset by 465 s and cut peak temperature of adjacent cells by 272 °C.",
-      "summary": "Researchers have developed a composite flame-retardant epoxy coating combining modified magnesium hydroxide with pentaerythritol phosphate (PEPA) that...",
-      "relevanceScore": 30,
-      "finalScore": 61.875828372668735
+      "finalScore": 61.758425958678416
     }
   ]
 }
