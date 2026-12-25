@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T06:49:55.456Z",
-  "updateTime": "2026/12/24 06:49:55",
+  "lastUpdated": "2026-12-25T07:06:18.259Z",
+  "updateTime": "2026/12/25 07:06:18",
   "totalArticles": 50,
   "categories": [
     "材料创新",
@@ -16,7 +16,7 @@
       "description": "Researchers have developed a durable fluorine-free superhydrophobic coating for 7075 aluminium alloy, combining femtosecond laser texturing with a spot-like organic-inorganic reinforcement. The biomimetic cauliflower-like interface delivers a water contact angle of 163.4°, corrosion protection efficiency of 99.86 % and ice adhesion as low as 34 kPa.",
       "summary": "Researchers have developed a durable fluorine-free superhydrophobic coating for 7075 aluminium alloy, combining femtosecond laser texturing with a spo...",
       "relevanceScore": 60,
-      "finalScore": 71.38699615839326
+      "finalScore": 71.24610978340405
     },
     {
       "title": "Rigid-flexible interface enhances carbon fibre/epoxy performance",
@@ -26,7 +26,7 @@
       "description": "A novel \"rigid-flexible\" interface design combining lignin-based epoxy resin with nano-cerium oxide sol significantly enhances the mechanical performance of carbon fibre/epoxy composites. The approach increased interlaminar shear strength by 55 %, flexural strength by 95 % and tensile strength by 67 %, while using renewable lignin as an eco-friendly alternative to petroleum-based modifiers.",
       "summary": "A novel \"rigid-flexible\" interface design combining lignin-based epoxy resin with nano-cerium oxide sol significantly enhances the mechanical performa...",
       "relevanceScore": 50,
-      "finalScore": 37.18549834254392
+      "finalScore": 37.14401742224838
     },
     {
       "title": "Recycled resin markets reset for 2027",
@@ -36,7 +36,7 @@
       "description": "US recycled plastics markets are ending 2026 with firmer bale pricing, steadier pellets, and improving competitiveness against virgin resin ahead of 2027.",
       "summary": "US recycled plastics markets are ending 2026 with firmer bale pricing, steadier pellets, and improving competitiveness against virgin resin ahead of 2...",
       "relevanceScore": 40,
-      "finalScore": 69.44538666753698
+      "finalScore": 69.27706854991209
     },
     {
       "title": "NIR Curing Enables Thick, Filler-Rich Anti-Corrosion Coatings",
@@ -46,7 +46,7 @@
       "description": "Researchers have developed a near-infrared (NIR) photopolymerisation strategy assisted by upconversion particles that overcomes the depth limitations of conventional UV curing. The approach enables uniform, complete curing of anti-corrosion coatings with up to 20 wt.% zinc molybdate filler and thicknesses above 750 µm.",
       "summary": "Researchers have developed a near-infrared (NIR) photopolymerisation strategy assisted by upconversion particles that overcomes the depth limitations ...",
       "relevanceScore": 90,
-      "finalScore": 84.42926508662043
+      "finalScore": 84.29504306661002
     },
     {
       "title": "Stabilised Zinc Flakes Enable Sustainable Water-borne Anti-corrosion Coatings",
@@ -56,7 +56,7 @@
       "description": "Additive-stabilised zinc flakes offer effective corrosion protection while meeting sustainability demands.",
       "summary": "Additive-stabilised zinc flakes offer effective corrosion protection while meeting sustainability demands....",
       "relevanceScore": 90,
-      "finalScore": 81.54761268366082
+      "finalScore": 81.42320015935476
     },
     {
       "title": "Nippon Paint Holdings to reacquire European automotive coatings business",
@@ -66,7 +66,7 @@
       "description": "Nippon Paint Holdings has announced the reacquisition of its European automotive coatings business from the Wuthelam Group. The transaction, valued at approximately EUR 47 million, follows a restructuring period during which the business was held by the controlling shareholder and has since returned to profitability.",
       "summary": "Nippon Paint Holdings has announced the reacquisition of its European automotive coatings business from the Wuthelam Group. The transaction, valued at...",
       "relevanceScore": 90,
-      "finalScore": 62.50972499902933
+      "finalScore": 62.450119762816236
     },
     {
       "title": "Machine Learning Predicts Acrylic Binder Odour from VOC Data",
@@ -76,7 +76,7 @@
       "description": "Researchers have developed the first machine learning model that accurately predicts odour intensity in acrylic binders from their volatile organic compound (VOC) profile. A Random Forest model combined with SHAP-based feature selection identified nine key sensory-driving volatiles and reduced the mean absolute error from 0.64 to 0.52.",
       "summary": "Researchers have developed the first machine learning model that accurately predicts odour intensity in acrylic binders from their volatile organic co...",
       "relevanceScore": 70,
-      "finalScore": 80.30866215637539
+      "finalScore": 80.15442595275258
     },
     {
       "title": "PET-RAFT Delivers Degradable Antimicrobial Polymers for Health Use",
@@ -86,7 +86,7 @@
       "description": "Researchers have used photoinduced electron/energy transfer RAFT (PET-RAFT) polymerisation to synthesise redox-responsive, degradable cationic antimicrobial polymers derived from lipoic acid. Tuning hydrophobicity and degree of polymerisation enabled strong activity against clinically relevant bacteria and fungi, while preserving biocompatibility and end-of-life degradability.",
       "summary": "Researchers have used photoinduced electron/energy transfer RAFT (PET-RAFT) polymerisation to synthesise redox-responsive, degradable cationic antimic...",
       "relevanceScore": 60,
-      "finalScore": 69.91990134605354
+      "finalScore": 69.78400914046682
     },
     {
       "title": "Bio-based methacrylates yield selective antimicrobial polymers",
@@ -96,7 +96,7 @@
       "description": "Researchers have developed 15 amphiphilic random copolymers from amino acid-derived and terpene-based methacrylates, demonstrating that lysine-rich compositions deliver the highest antimicrobial activity and selectivity. The findings open new pathways for sustainable alternatives to conventional antibiotics.",
       "summary": "Researchers have developed 15 amphiphilic random copolymers from amino acid-derived and terpene-based methacrylates, demonstrating that lysine-rich co...",
       "relevanceScore": 60,
-      "finalScore": 33.44505523259249
+      "finalScore": 33.43332784504545
     },
     {
       "title": "Cashew-Based Coating Self-Heals, Warns of Damage and Resists Corrosion",
@@ -106,7 +106,7 @@
       "description": "Researchers have developed a bio-based water-borne polyurethane coating from cashew nut shell oil that integrates multi-stimulus response, visual damage self-warning, 97.5 % self-healing efficiency and improved metal corrosion protection. The multifunctional system combines tannic acid, acylhydrazone diol and a rhodamine derivative within a single intelligent coating.",
       "summary": "Researchers have developed a bio-based water-borne polyurethane coating from cashew nut shell oil that integrates multi-stimulus response, visual dama...",
       "relevanceScore": 60,
-      "finalScore": 79.68502707468991
+      "finalScore": 79.5158931919359
     },
     {
       "title": "Real-Time Corrosion Monitoring Validates Smart Epoxy Coatings",
@@ -116,7 +116,7 @@
       "description": "Researchers have demonstrated that atmospheric corrosion monitoring (ACM) enables real-time, in-situ evaluation of smart epoxy coatings loaded with L-cysteine and AMT corrosion inhibitors. The inhibitor-loaded mesoporous silica nanoparticles delivered up to 8.5 times higher charge transfer resistance at scratched coating regions compared with blank epoxy.",
       "summary": "Researchers have demonstrated that atmospheric corrosion monitoring (ACM) enables real-time, in-situ evaluation of smart epoxy coatings loaded with L-...",
       "relevanceScore": 60,
-      "finalScore": 75.99813124711261
+      "finalScore": 75.84154800674207
     },
     {
       "title": "Hybrid Nanoparticles Boost Epoxy Anti-Corrosion and Wet Adhesion",
@@ -126,7 +126,7 @@
       "description": "Researchers have developed an epoxy nanocomposite coating containing GPMS-functionalised SiO₂/Al₂O₃ hybrid nanoparticles that cuts corrosion current density by more than two orders of magnitude on carbon steel. The 1:1 hybrid system also preserves 9.3 MPa wet adhesion after 40 days of salt-water immersion.",
       "summary": "Researchers have developed an epoxy nanocomposite coating containing GPMS-functionalised SiO₂/Al₂O₃ hybrid nanoparticles that cuts corrosion current d...",
       "relevanceScore": 70,
-      "finalScore": 75.1643135160746
+      "finalScore": 75.02758930169688
     },
     {
       "title": "Eggshell-Reinforced Coating Offers Fluorine-Free Corrosion Defence",
@@ -136,7 +136,7 @@
       "description": "Researchers have developed a fluorine-free superhydrophobic coating using discarded eggshells as a microscale skeleton, delivering strong mechanical durability and six orders of magnitude improvement in corrosion resistance. The coating retained its superhydrophobicity after 250 sandpaper abrasion cycles and 120 days of outdoor atmospheric exposure.",
       "summary": "Researchers have developed a fluorine-free superhydrophobic coating using discarded eggshells as a microscale skeleton, delivering strong mechanical d...",
       "relevanceScore": 60,
-      "finalScore": 73.0749003585012
+      "finalScore": 72.92826815206357
     },
     {
       "title": "Surventis and NIO Sign Automotive Coatings MOU",
@@ -146,7 +146,7 @@
       "description": "Surventis and NIO have signed a memorandum of understanding to extend and deepen their decade-long strategic partnership in automotive coatings. The agreement covers color design, color development, digital and sustainable solutions, and the optimization of coating processes across NIO's full vehicle lineup.",
       "summary": "Surventis and NIO have signed a memorandum of understanding to extend and deepen their decade-long strategic partnership in automotive coatings. The a...",
       "relevanceScore": 60,
-      "finalScore": 71.64027097760929
+      "finalScore": 71.4985224242919
     },
     {
       "title": "Pittsburgh Paints Company Sells Adhesives Business to Masco",
@@ -156,7 +156,7 @@
       "description": "The Pittsburgh Paints Company has divested its adhesives, sealants, and restoration business to Masco Corporation, sharpening its focus on paints, stains, and coatings for DIY and professional painters.",
       "summary": "The Pittsburgh Paints Company has divested its adhesives, sealants, and restoration business to Masco Corporation, sharpening its focus on paints, sta...",
       "relevanceScore": 40,
-      "finalScore": 69.87388028164655
+      "finalScore": 69.7041035195777
     },
     {
       "title": "US Drone Boom Boosts Plastics Manufacturing",
@@ -166,27 +166,7 @@
       "description": "US defense spending on drones is accelerating demand for advanced plastics, composites, and additive manufacturing as suppliers race to support evolving military platforms.",
       "summary": "US defense spending on drones is accelerating demand for advanced plastics, composites, and additive manufacturing as suppliers race to support evolvi...",
       "relevanceScore": 40,
-      "finalScore": 68.70229151532169
-    },
-    {
-      "title": "Podcast: Non-Destructive Terahertz Testing in Protective Coatings",
-      "link": "https://www.european-coatings.com/news/podcast-non-destructive-terahertz-testing-in-protective-coatings/",
-      "date": "2026-12-09T14:00:32.000Z",
-      "category": "汽车防腐",
-      "description": "Can non-destructive terahertz measurements accelerate formulation and reduce testing costs in heavy-duty corrosion protection? In the latest episode of the European Coatings Podcast, host Yeray López discusses modern testing approaches with Santiago Arias, Strategic Raw Material Project Coordinator at Hempel, and Julien Rzepkowski, Commercial Director at AMI.",
-      "summary": "Can non-destructive terahertz measurements accelerate formulation and reduce testing costs in heavy-duty corrosion protection? In the latest episode o...",
-      "relevanceScore": 40,
-      "finalScore": 66.53039663590718
-    },
-    {
-      "title": "Borchers Names IMCD Distributor for Coating Additives in Canada",
-      "link": "https://www.european-coatings.com/news/markets-companies/borchers-names-imcd-distributor-for-coating-additives-in-canada/",
-      "date": "2026-12-09T11:49:36.000Z",
-      "category": "汽车防腐",
-      "description": "Borchers, a Milliken brand, has appointed IMCD as its distributor for coating additives in Canada, effective January 1, 2027. The agreement covers paints, coatings, adhesives, and printing inks markets.",
-      "summary": "Borchers, a Milliken brand, has appointed IMCD as its distributor for coating additives in Canada, effective January 1, 2027. The agreement covers pai...",
-      "relevanceScore": 40,
-      "finalScore": 66.5082934701689
+      "finalScore": 68.5365029840883
     },
     {
       "title": "HOF-Based Self-Healing Coating Boosts Anticorrosion Performance",
@@ -196,7 +176,27 @@
       "description": "Researchers have developed a smart self-healing anticorrosion coating by encapsulating 8-hydroxyquinoline inside hydrogen-bonded organic framework (HOF) nanocontainers and incorporating them into a water-borne epoxy matrix. The pH-responsive system achieved 99.97 % anticorrosion efficiency on Q235 steel after 36 days of immersion in salt solution.",
       "summary": "Researchers have developed a smart self-healing anticorrosion coating by encapsulating 8-hydroxyquinoline inside hydrogen-bonded organic framework (HO...",
       "relevanceScore": 60,
-      "finalScore": 66.50313343885982
+      "finalScore": 66.3788723273197
+    },
+    {
+      "title": "Podcast: Non-Destructive Terahertz Testing in Protective Coatings",
+      "link": "https://www.european-coatings.com/news/podcast-non-destructive-terahertz-testing-in-protective-coatings/",
+      "date": "2026-12-09T14:00:32.000Z",
+      "category": "汽车防腐",
+      "description": "Can non-destructive terahertz measurements accelerate formulation and reduce testing costs in heavy-duty corrosion protection? In the latest episode of the European Coatings Podcast, host Yeray López discusses modern testing approaches with Santiago Arias, Strategic Raw Material Project Coordinator at Hempel, and Julien Rzepkowski, Commercial Director at AMI.",
+      "summary": "Can non-destructive terahertz measurements accelerate formulation and reduce testing costs in heavy-duty corrosion protection? In the latest episode o...",
+      "relevanceScore": 40,
+      "finalScore": 66.37200149933446
+    },
+    {
+      "title": "Borchers Names IMCD Distributor for Coating Additives in Canada",
+      "link": "https://www.european-coatings.com/news/markets-companies/borchers-names-imcd-distributor-for-coating-additives-in-canada/",
+      "date": "2026-12-09T11:49:36.000Z",
+      "category": "汽车防腐",
+      "description": "Borchers, a Milliken brand, has appointed IMCD as its distributor for coating additives in Canada, effective January 1, 2027. The agreement covers paints, coatings, adhesives, and printing inks markets.",
+      "summary": "Borchers, a Milliken brand, has appointed IMCD as its distributor for coating additives in Canada, effective January 1, 2027. The agreement covers pai...",
+      "relevanceScore": 40,
+      "finalScore": 66.34997357546403
     },
     {
       "title": "AI-guided Formulation for Lower-VOC and PFAS-free Coatings",
@@ -206,7 +206,17 @@
       "description": "Reducing volatile organic compounds (VOCs) or removing PFAS from a coating formulation is rarely a simple matter of swapping one raw material for another. A new solvent, surfactant, binder or additive can affect viscosity, cure, gloss, stability and cost—while also introducing production or supply-chain constraints.",
       "summary": "Reducing volatile organic compounds (VOCs) or removing PFAS from a coating formulation is rarely a simple matter of swapping one raw material for anot...",
       "relevanceScore": 40,
-      "finalScore": 66.24779910878325
+      "finalScore": 66.0903659686073
+    },
+    {
+      "title": "Pellet 3D Printing Leverages Rheon Polymer for Comfort, Impact Resistance",
+      "link": "https://www.plasticstoday.com/3d-printing/pellet-3d-printing-leverages-rheon-polymer-for-comfort-impact-resistance",
+      "date": "2026-12-24T13:25:15.000Z",
+      "category": "材料创新",
+      "description": "Pollen AM and Rheon Labs are bringing strain-rate-sensitive polymer materials to pellet 3D printing for lighter, impact-damping protective components without tooling.",
+      "summary": "Pollen AM and Rheon Labs are bringing strain-rate-sensitive polymer materials to pellet 3D printing for lighter, impact-damping protective components ...",
+      "relevanceScore": 30,
+      "finalScore": 65
     },
     {
       "title": "Fluorine-Free Bio-Coating Protects Cotton and Paper Substrates",
@@ -216,7 +226,7 @@
       "description": "Researchers have developed a particle-free, fluorine-free superhydrophobic coating for cotton fabric and kraft paper, based on interfacial assembly of chitosan and tannic acid combined with octadecylamine and octadecanethiol. The multifunctional coating delivers water contact angles above 150°, a UPF of 316 and up to 100 % antibacterial efficacy, while avoiding fluorinated chemistry.",
       "summary": "Researchers have developed a particle-free, fluorine-free superhydrophobic coating for cotton fabric and kraft paper, based on interfacial assembly of...",
       "relevanceScore": 30,
-      "finalScore": 64.93127648595677
+      "finalScore": 64.76130434021881
     },
     {
       "title": "Akzo Nobel Completes Sale of Indonesia Decorative Paints Business",
@@ -226,7 +236,7 @@
       "description": "Akzo Nobel has finalized the divestment of its stake in the Indonesia Decorative Paints joint venture to Nippon Paint, marking the first closing in a broader series of decorative paints divestments across Southeast Asia. The Dutch coatings manufacturer retains full ownership of its coatings activities in Indonesia.",
       "summary": "Akzo Nobel has finalized the divestment of its stake in the Indonesia Decorative Paints joint venture to Nippon Paint, marking the first closing in a ...",
       "relevanceScore": 40,
-      "finalScore": 64.58049283082019
+      "finalScore": 64.42873540425727
     },
     {
       "title": "PLASTICS Backs WRDA Recycling Infrastructure Push",
@@ -236,7 +246,7 @@
       "description": "The Senate-approved WRDA combines water infrastructure funding with recycling priorities that industry leaders say will strengthen recovery systems, manufacturing supply chains, and rural communities.",
       "summary": "The Senate-approved WRDA combines water infrastructure funding with recycling priorities that industry leaders say will strengthen recovery systems, m...",
       "relevanceScore": 30,
-      "finalScore": 64.53630338058016
+      "finalScore": 64.36767577139233
     },
     {
       "title": "2027 Auto Recovery Lifts Polymer Outlook",
@@ -246,7 +256,7 @@
       "description": "A 2027 auto sales rebound should lift polymer demand, but EV policy shifts, trade disputes, and production changes could disrupt suppliers.",
       "summary": "A 2027 auto sales rebound should lift polymer demand, but EV policy shifts, trade disputes, and production changes could disrupt suppliers....",
       "relevanceScore": 30,
-      "finalScore": 64.45243177026214
+      "finalScore": 64.28408967024961
     },
     {
       "title": "Butterfly-Inspired Coating De-Ices Surfaces Using Sunlight",
@@ -256,7 +266,7 @@
       "description": "Inspired by black butterfly wings, researchers have developed a hierarchical composite coating combining carbon black, MoS₂ nanoflowers and PDMS that achieves 92.5 % solar absorption and 81.5 % photothermal conversion efficiency. The superhydrophobic coating delays ice formation 33.5 times longer at –20 °C while enabling rapid sunlight-driven de-icing.",
       "summary": "Inspired by black butterfly wings, researchers have developed a hierarchical composite coating combining carbon black, MoS₂ nanoflowers and PDMS that ...",
       "relevanceScore": 30,
-      "finalScore": 64.43981867301102
+      "finalScore": 64.27151950951753
     },
     {
       "title": "UK Launches National Network for Sustainable Coatings Research",
@@ -266,7 +276,7 @@
       "description": "The UK's new Network+ for Sustainable Coatings, backed by EUR 1.63 million in EPSRC funding, unites 23 founding partners from industry, academia, and national organizations to accelerate the development of circular materials and sustainable surface technologies.",
       "summary": "The UK's new Network+ for Sustainable Coatings, backed by EUR 1.63 million in EPSRC funding, unites 23 founding partners from industry, academia, and ...",
       "relevanceScore": 30,
-      "finalScore": 64.4040163838028
+      "finalScore": 64.23583909566176
     },
     {
       "title": "First Graphene Expands Composites Partnership in China",
@@ -276,7 +286,7 @@
       "description": "Three-year collaboration with Unitex aims to accelerate development, scale-up, and commercialization of advanced composite materials.",
       "summary": "Three-year collaboration with Unitex aims to accelerate development, scale-up, and commercialization of advanced composite materials....",
       "relevanceScore": 30,
-      "finalScore": 63.53156875643245
+      "finalScore": 63.36636138626076
     },
     {
       "title": "Resin Markets Watch LYB Channelview Fire Fallout",
@@ -286,7 +296,7 @@
       "description": "LyondellBasell says all workers are accounted for and no injuries were reported after a fire at its Channelview North Plant.",
       "summary": "LyondellBasell says all workers are accounted for and no injuries were reported after a fire at its Channelview North Plant....",
       "relevanceScore": 30,
-      "finalScore": 63.49679340911508
+      "finalScore": 63.33170441846057
     },
     {
       "title": "Coral-Inspired Fluorescent Epoxy Coating Signals Aging Damage",
@@ -296,7 +306,7 @@
       "description": "Researchers have developed self-diagnostic fluorescent epoxy coatings inspired by marine corals that enable non-destructive, real-time monitoring of coating ageing. Using a covalently bound aggregation-induced emission (AIE) molecule at just 0.20 wt. %, the system achieves a fluorescence quantum yield of 47.02 % and a quantitative prediction model with maximum relative error of only 2.22 %.",
       "summary": "Researchers have developed self-diagnostic fluorescent epoxy coatings inspired by marine corals that enable non-destructive, real-time monitoring of c...",
       "relevanceScore": 30,
-      "finalScore": 63.437998875709646
+      "finalScore": 63.273110028806784
     },
     {
       "title": "JSW Dulux Strengthens Leadership in Decorative Paints",
@@ -306,7 +316,7 @@
       "description": "JSW Dulux Limited has named Rahul Mahajan as Chief Business Officer and Ritesh Bhansali as Chief Financial Officer. Both appointments are aimed at advancing the company's growth strategy in India's decorative paints market.",
       "summary": "JSW Dulux Limited has named Rahul Mahajan as Chief Business Officer and Ritesh Bhansali as Chief Financial Officer. Both appointments are aimed at adv...",
       "relevanceScore": 30,
-      "finalScore": 63.42594848634392
+      "finalScore": 63.26110066043395
     },
     {
       "title": "Bio-based Epoxy Coating Resists Marine Corrosion for 2,640 h",
@@ -316,7 +326,7 @@
       "description": "A new vanillin-derived epoxy coating with Schiff base linkages combines intrinsic flame retardancy, antibacterial activity, thermal self-healing and long-term marine corrosion protection. The system withstood 2,640 h of continuous salt spray testing without visible corrosion and achieved a glass transition temperature of 197 °C.",
       "summary": "A new vanillin-derived epoxy coating with Schiff base linkages combines intrinsic flame retardancy, antibacterial activity, thermal self-healing and l...",
       "relevanceScore": 60,
-      "finalScore": 63.36721866434531
+      "finalScore": 63.25363258858612
     },
     {
       "title": "Hidden Supplier Overlap Threatens Plastics Production",
@@ -326,7 +336,7 @@
       "description": "Hidden overlap among Tier-2 and Tier-3 suppliers can halt plastics production, while better mapping and monitoring can reveal risk before shortages emerge.",
       "summary": "Hidden overlap among Tier-2 and Tier-3 suppliers can halt plastics production, while better mapping and monitoring can reveal risk before shortages em...",
       "relevanceScore": 30,
-      "finalScore": 63.22889943903651
+      "finalScore": 63.06472239207999
     },
     {
       "title": "Titanium Dioxide Prices Rise Across China in December",
@@ -336,7 +346,7 @@
       "description": "A coordinated wave of titanium dioxide price increases has swept through the Chinese market in December 2026, initiated by LB Group and followed by multiple producers including Guangdong Huiyun Titanium Industry. Both domestic and export prices are being adjusted uniformly across the industry, effective December 15, 2026.",
       "summary": "A coordinated wave of titanium dioxide price increases has swept through the Chinese market in December 2026, initiated by LB Group and followed by mu...",
       "relevanceScore": 30,
-      "finalScore": 63.1921489870414
+      "finalScore": 63.02809704309891
     },
     {
       "title": "Self-powered polymer gauze speeds wound healing",
@@ -346,7 +356,7 @@
       "description": "A disposable piezoelectric polymer gauze matched cotton’s comfort and absorption while accelerating wound healing through electrical stimulation generated by normal body movement.",
       "summary": "A disposable piezoelectric polymer gauze matched cotton’s comfort and absorption while accelerating wound healing through electrical stimulation gener...",
       "relevanceScore": 30,
-      "finalScore": 63.06123218396496
+      "finalScore": 62.89762589676306
     },
     {
       "title": "BOSAD Chairman Tolga Kayalar on the Future of Turkish Coatings",
@@ -356,7 +366,7 @@
       "description": "Rising costs, shifting supply chains and sustainability demands are testing Türkiye’s paint and coatings manufacturers. For Tolga Kayalar, newly-elected Chairman of the Turkish paints and coatings industry association BOSAD, they also create an opportunity to compete on innovation, quality and reliability rather than price alone. In this interview with European Coatings, he outlines BOSAD’s priorities for R&D, digitalisation and exports - and how Turkish manufacturers can have a stronger...",
       "summary": "Rising costs, shifting supply chains and sustainability demands are testing Türkiye’s paint and coatings manufacturers. For Tolga Kayalar, newly-elect...",
       "relevanceScore": 40,
-      "finalScore": 62.92063117818089
+      "finalScore": 62.774524122819805
     },
     {
       "title": "Berger Paints Acquires Industrial Flooring Maker Rocland",
@@ -366,7 +376,7 @@
       "description": "Indian paint and coatings manufacturer Berger Paints India has agreed to acquire Rocland, a Pune-based maker of industrial and chemical-resistant flooring, for up to EUR 2.07 million. The deal adds an industrial flooring segment to Berger Paints' existing paints and coatings business.",
       "summary": "Indian paint and coatings manufacturer Berger Paints India has agreed to acquire Rocland, a Pune-based maker of industrial and chemical-resistant floo...",
       "relevanceScore": 40,
-      "finalScore": 62.8310480828261
+      "finalScore": 62.68524597923094
     },
     {
       "title": "DARPA Aims to Make 3D Printing Resin from Plants",
@@ -376,7 +386,7 @@
       "description": "DARPA has awarded $6.4 million to study whether lignin-based resin can support on-site 3D printing of military parts.",
       "summary": "DARPA has awarded $6.4 million to study whether lignin-based resin can support on-site 3D printing of military parts....",
       "relevanceScore": 30,
-      "finalScore": 62.749691776755775
+      "finalScore": 62.58714601103908
     },
     {
       "title": "UMILE Program Promotes Plastic Recycling",
@@ -386,7 +396,7 @@
       "description": "",
       "summary": "...",
       "relevanceScore": 30,
-      "finalScore": 62.735626893160344
+      "finalScore": 62.573129006020224
     },
     {
       "title": "Safety data sheets: Why Maintenance Is More Important Than Creation",
@@ -396,7 +406,7 @@
       "description": "A Europe-wide audit published in 2024 revealed that over a third of the audited safety data sheets were non-compliant. This is rarely due to a lack of technical expertise. Far more often, formulations, suppliers, or legal requirements change, and nobody updates the documents in time. Where do the most common errors occur and how can companies quickly check whether their own safety data sheets are still compliant? By Wafa Stapelfeld, Umco.",
       "summary": "A Europe-wide audit published in 2024 revealed that over a third of the audited safety data sheets were non-compliant. This is rarely due to a lack of...",
       "relevanceScore": 30,
-      "finalScore": 62.695193518055326
+      "finalScore": 62.532833271048
     },
     {
       "title": "Inside the End-of-Life Case for Fluoropolymers",
@@ -406,7 +416,7 @@
       "description": "As Europe considers how PFAS should be regulated under REACH, the question of what happens to fluoropolymers once they reach the end of their life deserves closer attention. By Caroline Andersson, ­Director Fluoropolymers Product Group, Plastics Europe.",
       "summary": "As Europe considers how PFAS should be regulated under REACH, the question of what happens to fluoropolymers once they reach the end of their life des...",
       "relevanceScore": 40,
-      "finalScore": 62.5599382371825
+      "finalScore": 62.41505902451739
     },
     {
       "title": "Resin Talk: In Contracts, the Real Negotiation Is the Differential",
@@ -416,7 +426,7 @@
       "description": "\\Michael Workman says resin buyers should focus less on index timing and more on the differential, the contract term that shapes total cost over time.",
       "summary": "\\Michael Workman says resin buyers should focus less on index timing and more on the differential, the contract term that shapes total cost over time....",
       "relevanceScore": 30,
-      "finalScore": 62.07705890594956
+      "finalScore": 61.91680286443764
     },
     {
       "title": "New PBT Resin Targets Vibration Control",
@@ -426,7 +436,7 @@
       "description": "Toray has developed a high-damping PBT resin that pairs stiffness with noise reduction and is targeting full-scale production by fiscal 2029.",
       "summary": "Toray has developed a high-damping PBT resin that pairs stiffness with noise reduction and is targeting full-scale production by fiscal 2029....",
       "relevanceScore": 30,
-      "finalScore": 62.05612335907347
+      "finalScore": 61.895938584712624
     },
     {
       "title": "Flex Spinout Sharpens Focus on Plastics Growth",
@@ -436,7 +446,7 @@
       "description": "As Flex prepares to spin off Axiom, the manufacturer is doubling down on plastics-rich, high-value markets led by medical devices, robotics, and automation.",
       "summary": "As Flex prepares to spin off Axiom, the manufacturer is doubling down on plastics-rich, high-value markets led by medical devices, robotics, and autom...",
       "relevanceScore": 30,
-      "finalScore": 62.025410762688644
+      "finalScore": 61.86533053774603
     },
     {
       "title": "UV-Curable Coating Boosts Solar Panel Efficiency and Self-Cleaning",
@@ -446,7 +456,7 @@
       "description": "Researchers have developed a UV-curable superhydrophilic silica/polyvinylpyrrolidone (SiO₂-PVP) composite coating that combines anti-reflection, self-cleaning and anti-fogging properties for photovoltaic modules. Applied to perovskite solar cells, the coating raised power conversion efficiency from 12.0 % to 13.5 % while curing in just 60 s under 365 nm UV light.",
       "summary": "Researchers have developed a UV-curable superhydrophilic silica/polyvinylpyrrolidone (SiO₂-PVP) composite coating that combines anti-reflection, self-...",
       "relevanceScore": 30,
-      "finalScore": 62.00688360556203
+      "finalScore": 61.846866449318505
     },
     {
       "title": "Your Fleet Emissions Are in Your Suppliers&#039; Vans",
@@ -456,7 +466,7 @@
       "description": "",
       "summary": "...",
       "relevanceScore": 30,
-      "finalScore": 62.006357473689185
+      "finalScore": 61.84634210846262
     },
     {
       "title": "Two-Component Sizing Agent Nearly Doubles CF/EPDM Peel Strength",
@@ -466,7 +476,7 @@
       "description": "Researchers have developed an eco-friendly two-component aqueous sizing agent for carbon fibres that nearly doubles the interfacial peel strength of carbon fibre/EPDM rubber composites from 1.22 to 2.36 kN/m. The system supports higher reliability of thermal insulation layers in solid rocket motors while avoiding toxic resorcinol-formaldehyde chemistry.",
       "summary": "Researchers have developed an eco-friendly two-component aqueous sizing agent for carbon fibres that nearly doubles the interfacial peel strength of c...",
       "relevanceScore": 30,
-      "finalScore": 61.732186497149044
+      "finalScore": 61.57310444331488
     },
     {
       "title": "Thermal Protection Coatings Tested Under Aerothermal-Vibration Coupling",
@@ -476,7 +486,7 @@
       "description": "Researchers have developed three structural variants of polymer-based ablation thermal protection coatings (ATPCs) for hypersonic vehicles and evaluated their performance under a self-built aerothermal-vibration coupling test system. All three coatings resisted peak surface temperatures of up to 966 °C and 155 s of combined thermal and random vibration loading without delamination or through-thickness cracking.",
       "summary": "Researchers have developed three structural variants of polymer-based ablation thermal protection coatings (ATPCs) for hypersonic vehicles and evaluat...",
       "relevanceScore": 30,
-      "finalScore": 61.487155348454046
+      "finalScore": 61.32890741048969
     },
     {
       "title": "The Companies That Win the AI Era Won&#039;t Have the Best Technology. They&#039;ll Have the Most Trust.",
@@ -486,7 +496,7 @@
       "description": "",
       "summary": "...",
       "relevanceScore": 30,
-      "finalScore": 61.27708805421803
+      "finalScore": 61.119555210905034
     },
     {
       "title": "Ionic Liquid/MXene Coating Detects Fires in 4 Seconds Without Power",
@@ -496,17 +506,7 @@
       "description": "Researchers have developed a self-powered flame-retardant coating combining a halogen-free hypophosphite ionic liquid with MXene nanosheets in a polyvinyl butyral matrix. The thermoelectric coating triggers a fire alarm within 4 s without external power and achieves UL-94 V-0 classification with self-extinguishment in approximately 2 s.",
       "summary": "Researchers have developed a self-powered flame-retardant coating combining a halogen-free hypophosphite ionic liquid with MXene nanosheets in a polyv...",
       "relevanceScore": 30,
-      "finalScore": 61.24205386127338
-    },
-    {
-      "title": "Akzo Nobel Opens Aerospace Coatings Facility in Dubai",
-      "link": "https://www.european-coatings.com/news/markets-companies/akzo-nobel-opens-aerospace-coatings-facility-in-dubai/",
-      "date": "2026-12-08T06:03:02.000Z",
-      "category": "汽车防腐",
-      "description": "Akzo Nobel Aerospace Coatings has inaugurated a color blending and distribution facility in Dubai, aimed at improving supply to commercial aviation operators, MROs, OEMs, and industry partners across the Middle East.",
-      "summary": "Akzo Nobel Aerospace Coatings has inaugurated a color blending and distribution facility in Dubai, aimed at improving supply to commercial aviation op...",
-      "relevanceScore": 30,
-      "finalScore": 61.20669892483404
+      "finalScore": 61.08464027861959
     }
   ]
 }
